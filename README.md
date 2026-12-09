@@ -2,9 +2,33 @@
 
 智研（Zhiyan）的 OpenCode skills 集合，供 OpenCode for Android 使用。
 
-## 技能一覽
+## 三工廠（Agent / Skill / Prompt Factory + 獨立驗收）
 
-| 技能 | 一句話說明 |
+| 技能 | 說明 |
+|---|---|
+| agent-factory | 代理工廠——設計、製造、驗收 AI 代理與工作流（v1.0.0-rc.2） |
+| skill-factory | 技能工廠——提煉、封裝、驗收可重用技能（v1.0.0-rc.2） |
+| prompt-factory | 提示詞工廠 v10.4.0（獨立版） |
+| independent-evaluator | 獨立品質驗收——測試、證據、版本、發布裁決（v1.0.0-rc.2） |
+
+> 三工廠各自獨立版本（不合併）；`independent-evaluator` 是共用驗收，不是第四個工廠。
+
+## 治理 / 開發
+
+| 技能 | 說明 |
+|---|---|
+| skill-qc | 技能驗收品管 |
+| strat-partner | 戰略治理 |
+
+## 法律
+
+| 技能 | 說明 |
+|---|---|
+| zhiyan-legal | 智研台灣法律分析 |
+
+## 工具 / 開發
+
+| 技能 | 說明 |
 |---|---|
 | agy-adb-bridge | Android ADB / Shizuku 橋接 |
 | artex-blue-team | 藍隊偵測工程 |
@@ -15,14 +39,7 @@
 | skill-testing | 技能驗收測試 |
 | systematic-debugging | 系統化除錯 |
 | test-driven-development | 測試驅動開發 |
-| writer-compiler | 寫手系統指令編譯 |
-| zhiyan-legal | 智研台灣法律分析 |
-| skill-qc | 技能驗收品管 |
-| strat-partner | 戰略治理 |
-| agent-factory | 代理工廠（設計/製造/驗收 AI 代理） |
-| skill-factory | 技能工廠（提煉/封裝/驗收可重用技能） |
-| independent-evaluator | 獨立品質驗收（證據/版本/發布裁決） |
-| prompt-factory | 提示詞工廠 v10.4.0 |
+| writer-compiler | 寫手系統指令編譯（含 prompt-factory v11.2.0） |
 
 ## 技能詳細說明
 
