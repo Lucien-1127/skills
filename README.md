@@ -74,6 +74,16 @@
 
 ## 安裝
 
+### 一鍵安裝
+
+```bash
+git clone https://github.com/Lucien-1127/opencodeskill.git
+cd opencodeskill
+bash install.sh
+```
+
+### 手動安裝
+
 把 skill 目錄複製到 OpenCode 的 skills 目錄：
 
 ```text
