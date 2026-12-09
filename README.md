@@ -2,20 +2,75 @@
 
 智研（Zhiyan）的 OpenCode skills 集合，供 OpenCode for Android 使用。
 
-## 技能列表
+## 技能一覽
 
-| 技能 | 說明 |
+| 技能 | 一句話說明 |
 |---|---|
-| agy-adb-bridge | Android ADB / Shizuku 橋接，取得 uid=2000(shell) 權限 |
-| artex-blue-team | 藍隊偵測工程：Sigma/Suricata 日誌獵捕、MITRE ATT&CK 覆蓋 |
-| compose-preview | Android Jetpack Compose @Preview 渲染 |
-| device-hub | Android 裝置與 AVD（虛擬裝置）管理 |
-| github | GitHub MCP Server（91 工具）+ Git/GH CLI 工作流 |
-| review-helper | 程式碼審查：分級回報問題 + 可執行修正建議 |
-| skill-testing | 技能驗收測試：正向/負向/邊界/回歸 |
-| systematic-debugging | 系統化除錯：先根因、後修法 |
-| test-driven-development | 測試驅動開發：RED-GREEN-REFACTOR |
+| agy-adb-bridge | Android ADB / Shizuku 橋接 |
+| artex-blue-team | 藍隊偵測工程 |
+| compose-preview | Android Compose Preview 渲染 |
+| device-hub | Android 裝置與 AVD 管理 |
+| github | GitHub MCP + Git/GH CLI |
+| review-helper | 程式碼審查 |
+| skill-testing | 技能驗收測試 |
+| systematic-debugging | 系統化除錯 |
+| test-driven-development | 測試驅動開發 |
 | writer-compiler | 寫手系統指令編譯 |
+| zhiyan-legal | 智研台灣法律分析 |
+
+## 技能詳細說明
+
+### agy-adb-bridge — Android ADB / Shizuku 橋接
+- **用途**：在 Android 上取得持久的 uid=2000(shell) 權限，執行 ADB / Shizuku 命令。
+- **何時使用**：檢查、配對、重連、除錯 elevated shell / rish 權限時。
+- **主要功能**：android-tools（adb + adbkey + tcpip 5555）、零輪詢 mDNS 發現、自癒 rish 包裝（2 秒 MIUI 安全 Shizuku fallback）。
+
+### artex-blue-team — 藍隊偵測工程
+- **用途**：藍隊偵測工程、Sigma/Suricata 日誌獵捕、MISP/CSV 威脅情報匯出、MITRE ATT&CK v16 覆蓋分析、唯讀主機取證。
+- **何時使用**：疑似主機活動、用 Sigma/Suricata 規則獵捕 web/proxy/process 日誌、匯出 IOC 與 ATT&CK 覆蓋。
+- **來源**：移植自 jiwoochris/artex-global。
+
+### compose-preview — Android Compose Preview
+- **用途**：用 `android preview render` 渲染 Jetpack Compose @Preview 函式，顯示在 Compose Preview 面板。
+- **何時使用**：想看 Compose 預覽、或檢視 UI 修改結果時（改完程式碼要重新渲染）。
+
+### device-hub — Android 裝置管理
+- **用途**：管理 Android 裝置與 AVD（列表、啟動、停止、建立、移除），列出 adb 連線的實體裝置，鏡像與控制畫面（video / touch / keyboard / mouse）。
+- **何時使用**：需要管理 AVD、鏡像控制裝置、用 `android layout` / `android screen` / `adb` 檢視畫面時。
+
+### github — GitHub MCP + Git/GH CLI
+- **用途**：原生 Android ARM64 GitHub MCP Server（v2.1.0，91 工具）+ Bionic Git/GH CLI 工作流。
+- **何時使用**：處理 GitHub repo、PR、Issue、code review、workflow run、git push/clone（Android 上）。
+- **特色**：零 Docker、自動 OAuth token 發現（gh / ~/.netrc / PAT）。
+
+### review-helper — 程式碼審查
+- **用途**：分級回報程式碼 / PR 審查的問題，給出可執行的修正建議。
+- **何時使用**：使用者要求程式碼審查、PR 審查、評估修改檔案風險時。
+
+### skill-testing — 技能驗收測試
+- **用途**：驗證 skill 行為、判斷是否正確觸發、建立「無技能／有技能」基準對照、產出驗收報告。
+- **何時使用**：建立或修改 skill 後需驗證時。
+- **涵蓋**：正向、負向、邊界、指令衝突、觸發與不應觸發、回歸測試。
+
+### systematic-debugging — 系統化除錯
+- **用途**：在提出修法前先做根因調查。
+- **何時使用**：遇到 bug、測試失敗、非預期行為、效能或建置問題時。
+- **原則**：先根因、後修法，避免盲目重試與症狀修補。
+
+### test-driven-development — 測試驅動開發
+- **用途**：先寫失敗測試再寫最小程式碼。
+- **何時使用**：實作功能、修 bug、重構程式碼前。
+- **涵蓋**：RED-GREEN-REFACTOR、反合理化、設定檔例外。
+
+### writer-compiler — 寫手系統指令編譯
+- **用途**：編譯「寫手系統指令」（生成寫手指令、做主題寫手、編譯寫手 prompt）。
+- **何時使用**：需要編譯寫手指令時。
+- **邊界**：直接寫文章、一般提示詞優化不觸發。
+
+### zhiyan-legal — 智研台灣法律分析
+- **用途**：台灣法律問題分析與研究，先查法條 / 判決 / 來源，綁定主張與證據，資料不足就標示不硬猜。
+- **何時使用**：問台灣法律問題、需要法條依據或判決研究時。
+- **原則**：寧可說不知道，不隨意捏造；每個硬結論都附可驗證來源。
 
 ## 安裝
 
@@ -32,7 +87,8 @@
 ├── skill-testing/
 ├── systematic-debugging/
 ├── test-driven-development/
-└── writer-compiler/
+├── writer-compiler/
+└── zhiyan-legal/
 ```
 
 每個 skill 一個目錄，含 `SKILL.md`（frontmatter: `name` + `description`）及相關文件。
