@@ -1,0 +1,13 @@
+interface:
+  display_name: 提示詞工廠
+  short_description: 建立、優化、評估跨模型提示詞，以及代理與多代理系統指令
+  default_prompt: 使用 $prompt-factory，把我的需求整理成可直接複製且可驗收的提示詞。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
