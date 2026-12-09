@@ -1,4 +1,4 @@
-# opencodeskill — 智研 OpenCode Skills 集合
+# skills — 智研 OpenCode Skills 集合
 
 智研（Zhiyan）的 OpenCode skills 集合，供 OpenCode for Android 使用。
 
@@ -77,8 +77,8 @@
 ### 一鍵安裝
 
 ```bash
-git clone https://github.com/Lucien-1127/opencodeskill.git
-cd opencodeskill
+git clone https://github.com/Lucien-1127/skills.git
+cd skills
 bash install.sh
 ```
 
